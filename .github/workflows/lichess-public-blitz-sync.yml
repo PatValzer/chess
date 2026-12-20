@@ -1,6 +1,10 @@
 name: Sync Lichess public Blitz games
 
 on:
+  push:
+    paths:
+      - ".github/workflows/lichess-public-blitz-sync.yml"
+      - "tools/lichess_public_blitz_sync.py"
   schedule:
     - cron: "15 4 * * *"
   workflow_dispatch:
