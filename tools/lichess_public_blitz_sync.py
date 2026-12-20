@@ -32,7 +32,7 @@ def headers(game: str) -> dict[str, str]:
 
 def game_id(game: str) -> str:
     site = headers(game).get("Site", "")
-    match = re.search(r"lichess\.org/([A-Za-z0-9]{8})", site)
+    match = re.search(r"lichess\.org/(?:game/)?([A-Za-z0-9]{8})(?:/|$)", site)
     if not match:
         raise ValueError(f"Cannot extract Lichess game ID from Site header: {site!r}")
     return match.group(1)
