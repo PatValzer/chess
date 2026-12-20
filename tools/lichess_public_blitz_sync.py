@@ -101,11 +101,26 @@ def main() -> None:
 
     if latest_timestamp is not None:
         # A 48-hour overlap protects against delayed exports; IDs remove duplicates.
-        pgn = fetch_page(since=max(0, latest_timestamp - 48 * 60 * 60 * 1000))
-        for game in parse_games(pgn):
-            gid = game_id(game)
-            if gid not in known_ids:
-                new_games[gid] = (game_timestamp(game), game)
+        # Paginate if more than PAGE_SIZE games fall inside the overlap window.
+        since = max(0, latest_timestamp - 48 * 60 * 60 * 1000)
+        until = None
+        while True:
+            pgn = fetch_page(until=until, since=since)
+            page = parse_games(pgn)
+            if not page:
+                break
+            for game in page:
+                gid = game_id(game)
+                if gid not in known_ids:
+                    new_games[gid] = (game_timestamp(game), game)
+            if len(page) < PAGE_SIZE:
+                break
+            oldest = min(game_timestamp(game) for game in page)
+            next_until = oldest - 1
+            if until is not None and next_until >= until:
+                raise RuntimeError("Pagination did not move backwards; stopping to avoid duplicates.")
+            until = next_until
+            time.sleep(1)
     else:
         # First run: walk backwards in bounded pages until the complete public
         # Blitz history has been downloaded.
