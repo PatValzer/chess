@@ -51972,3 +51972,25 @@
 [Termination "Normal"]
 
 1. e4 c5 2. Nf3 Nc6 3. c3 g6 4. d4 cxd4 5. cxd4 d5 6. e5 Bg7 7. Bf4 e6 8. Bb5 a6 9. Ba4 b5 10. Bb3 Qb6 11. a3 a5 12. O-O f6 13. a4 b4 14. Nbd2 Nxd4 15. Be3 fxe5 16. Rc1 Ba6 17. Re1 Nxf3+ 18. Nxf3 Qd6 19. Rc2 Ne7 20. Bg5 O-O 21. Nxe5 Bxe5 22. Bh6 Rf7 23. Re3 Bf4 24. Rf3 Bxh6 25. Rxf7 Kxf7 26. Qf3+ Kg8 0-1
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/Vhp0r50t"]
+[Date "2026.12.24"]
+[Round "-"]
+[White "pkvpkvpkv"]
+[Black "AltxanderM"]
+[Result "1-0"]
+[GameId "Vhp0r50t"]
+[UTCDate "2026.12.24"]
+[UTCTime "18:50:00"]
+[WhiteElo "1351"]
+[BlackElo "1342"]
+[WhiteRatingDiff "+8"]
+[BlackRatingDiff "-6"]
+[Variant "Standard"]
+[TimeControl "300+3"]
+[ECO "C21"]
+[Opening "Danish Gambit"]
+[Termination "Time forfeit"]
+
+1. e4 e5 2. d4 exd4 3. c3 Bc5 4. cxd4 Bb6 5. Be3 Qf6 6. Nf3 h6 7. Nc3 Ne7 8. Bd3 O-O 9. e5 Qe6 10. d5 Nxd5 11. Bc4 c6 12. Nxd5 cxd5 13. Bxd5 Ba5+ 14. Ke2 Qa6+ 15. Qd3 Qxd3+ 16. Kxd3 Nc6 17. Bc5 Re8 18. Bd6 Nb4+ 19. Kc4 Nxd5 20. Kxd5 b5 21. Kc5 Bb6+ 22. Kxb5 Bb7 23. Rac1 Bc6+ 24. Ka6 Bxf2 25. Rhf1 Bb6 26. b4 Rec8 27. b5 Bd5 28. Rfd1 Bxa2 29. Rxc8+ Rxc8 30. Kb7 Rc2 31. g3 Be6 32. Nd4 Rxh2 33. Nxe6 fxe6 34. Kc8 Rb2 35. Kxd7 Rxb5 36. Kxe6 Rb3 37. Kd7 Rxg3 38. Re1 1-0
